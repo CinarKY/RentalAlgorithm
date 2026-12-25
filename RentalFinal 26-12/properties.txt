@@ -1,0 +1,10 @@
+HotelRoom 210 Izmir Alsancak 2000.0 Double
+House 101 Ankara Bilkent 2500.0 3 false
+House 102 Istanbul Kadikoy 4500.0 4 true
+House 103 Izmir Cesme 6000.0 5 true
+House 104 Antalya Alanya 3500.0 3 true
+HotelRoom 200 Ankara Kizilay 1200.0 Single
+House 105 Hatay Iskenderun 1800.0 2 false
+HotelRoom 220 Antalya Lara 5000.0 Suite
+HotelRoom 205 Istanbul Taksim 2800.0 Double
+HotelRoom 230 Mugla Bodrum 6500.0 Suite

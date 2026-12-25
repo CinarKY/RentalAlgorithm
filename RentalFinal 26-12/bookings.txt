@@ -1,0 +1,10 @@
+1001|Ahmet Yilmaz|3|101
+1002|Elif Kaya|5|102
+1003|Mehmet Demir|7|103
+1004|Zeynep Celik|4|104
+1005|Can Aydin|2|105
+1006|Deniz Arslan|1|200
+1007|Ece Sahin|3|205
+1008|Burak Yildiz|4|210
+1009|Selin Aksoy|6|220
+1010|Ali Veli|10|230
