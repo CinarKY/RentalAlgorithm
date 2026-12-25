@@ -1,0 +1,2 @@
+House 1 Ankara sdfhkbds 1600.0 2 true
+HotelRoom 2 Antalya sdfjn 2000.0 Single
