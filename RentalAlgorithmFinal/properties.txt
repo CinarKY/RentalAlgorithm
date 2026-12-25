@@ -1,0 +1,4 @@
+House 1 Ankara sdfhkbds 1600.0 2 true
+HotelRoom 3 baku xetai 1230.0 Double
+House 4 izmir bla 1234.0 4 true
+HotelRoom 1001 istanbul taksim 1000.0 Double

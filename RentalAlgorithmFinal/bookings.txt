@@ -1,0 +1,13 @@
+Booking Id=4,
+ Guest Name=true,
+ Nights=7,
+ Total Price=8638.0
+
+--- House Details ---
+Property Id=4,
+ Address=bla, izmir,
+ Base Price=1234.0,
+ Number of Rooms=4,
+ Pool Status=Has pool.
+
+---------------------------
